@@ -164,3 +164,7 @@ cd ~/code/heron && claude --remote-control heron
 ```
 
 The `heron` skill in `.claude/skills/` teaches that session the commands above, so you can ask "what needs me?" or "merge !38053".
+
+## License
+
+MIT. See [LICENSE](LICENSE).
